@@ -1,0 +1,41 @@
+/* App.css */
+body {
+  font-family: "Poppins", sans-serif; /* police moderne */
+  background-color: #f8fafc; /* gris très clair */
+}
+
+.nav-tabs .nav-link {
+  color: #555;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.nav-tabs .nav-link.active {
+  color: #fff;
+  background-color: #ffc400;
+  border-color: #fde71e;
+}
+
+.nav-tabs .nav-link:hover {
+  background-color: #06d65d;
+  color: #fff;
+  border-color: #06d65d;
+}
+
+.btn-primary {
+  background-color: #cc0077;
+  border: none;
+  font-weight: 600;
+}
+
+.btn-primary:hover {
+  background-color: #004a99;
+}
+.btn-success{
+  background-color:#ffc400;
+  border-color: #ffc400;
+
+}
+.btn-success:hover{
+  background-color: #06d65d;
+}
